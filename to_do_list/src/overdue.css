@@ -1,0 +1,182 @@
+body {
+    background-color: #F1F5F9;
+    margin: 0;
+    padding: 15px 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.main_area {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 0 auto;
+}
+
+.sidebar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 70px;
+    border-radius: 30px;
+    padding: 0 6px;
+    background-color: #FFFFFF;
+    border: #E2E8F0 1px solid;
+}
+
+.active {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    height: 50px;
+    border-radius: 30px;
+    background-color: #334155;
+    border: none;
+    color: #FFFFFF;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 28px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.inactive {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    height: 50px;
+    border-radius: 30px;
+    background-color: #E2E8F0;
+    border: none;
+    color: #334155;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 28px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #E2E8F0;
+    border: none;
+    cursor: pointer;
+    background-image: url("/coolpic.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.block_header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    border-radius: 30px;
+    background-color: #334155;
+    border: none;
+    color: #FFFFFF;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 28px;
+}
+
+.content_area:has(.block_header:only-child)::after {
+    content: "Nothing overdue! You're on fire!";
+    color: #334155;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 28px;
+    margin: auto;
+}
+
+.content_area {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: 75vh;
+    border-radius: 30px;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: #E2E8F0 1px solid;
+}
+
+.overdue_group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.group_header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    border-radius: 30px;
+    padding: 0 25px;
+    box-sizing: border-box;
+    color: #FFFFFF;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 28px;
+}
+
+.task_item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    border-radius: 30px;
+    padding: 0 6px 0 25px;
+    box-sizing: border-box;
+    background-color: #F8FAFC;
+    border: #CBD5E1 1px solid;
+}
+
+.task_info {
+    color: #1E293B;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 28px;
+}
+
+.task_right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.status {
+    appearance: none;
+    margin: 0;
+    width: 85px;
+    height: 40px;
+    border-radius: 20px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.days_3 .group_header,
+.days_3 .status {
+    background-color: #FDE073;
+}
+
+.week_1 .group_header,
+.week_1 .status {
+    background-color: #F6AD67;
+}
+
+.month_1 .group_header,
+.month_1 .status {
+    background-color: #F89A9A;
+}
+
+.overdue_group .status:checked {
+    background-color: #22C55E;
+}

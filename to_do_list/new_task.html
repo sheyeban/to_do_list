@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Task</title>
+    <link rel="stylesheet" href="/src/new_task.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <a href="my_tasks.html" class="inactive">My Tasks</a>
+            <a href="today.html" class="inactive">Today</a>
+            <a href="overdue.html" class="inactive">Overdue</a>
+            <a href="new_task.html" class="active">New Task</a>
+            <a href="profile.html" class="profile active_profile"></a>
+        </div>
+        <div class="content_area">
+            <div class="task_info">
+                <div class="block_header">Task Name</div>
+                <p class="title">Name</p>
+                <input class="input_area" type="text">
+                <p class="title">Description</p>
+                <input class="input_area" type="text">
+                <p class="title">Deadline</p>
+                <input class="input_area" type="date">
+                <div class="info_buttons">
+                    <button class="save">Save</button>
+                    <button class="delete">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/new_task.js"></script>
+</body>
+</html>

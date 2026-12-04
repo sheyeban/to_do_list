@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks</title>
+    <link rel="stylesheet" href="/src/my_tasks.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <a href="my_tasks.html" class="active">My Tasks</a>
+            <a href="today.html" class="inactive">Today</a>
+            <a href="overdue.html" class="inactive">Overdue</a>
+            <a href="new_task.html" class="inactive">New Task</a>
+            <a href="profile.html" class="profile active_profile"></a>
+        </div>
+        <div class="content_area">
+            <div class="tasks">
+                <div class="in_progress">
+                    <div class="block_header">In progress</div>
+                </div>
+                <div class="done">
+                    <div class="block_header">Done</div>
+                </div>
+            </div>
+            <div class="task_info">
+                <div class="block_header">Task Name</div>
+                <p class="title">Name</p>
+                <input class="input_area" type="text">
+                <p class="title">Description</p>
+                <input class="input_area" type="text">
+                <p class="title">Deadline</p>
+                <input class="input_area" type="date">
+                <p class="title">Status</p>
+                <select class="input_area">
+                    <option value="in_progress">In progress</option>
+                    <option value="done">Done</option>
+                    <option value="overdue">Overdue</option>
+                </select>
+                <div class="info_buttons">
+                    <button class="save">Save</button>
+                    <button class="delete">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/my_tasks.js"></script>
+</body>
+</html>

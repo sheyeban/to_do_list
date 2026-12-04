@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overdue</title>
+    <link rel="stylesheet" href="/src/overdue.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <a href="my_tasks.html" class="inactive">My Tasks</a>
+            <a href="today.html" class="inactive">Today</a>
+            <a href="overdue.html" class="active">Overdue</a>
+            <a href="new_task.html" class="inactive">New Task</a>
+            <a href="profile.html" class="profile active_profile"></a>
+        </div>
+        <div class="content_area">
+    <div class="block_header">Overdue</div>
+    <div class="overdue_group days_3">
+        <div class="group_header">More than 3 days</div>
+    </div>
+    <div class="overdue_group week_1">
+        <div class="group_header">More than 1 week</div>
+    </div>
+    <div class="overdue_group month_1">
+        <div class="group_header">More than 1 month</div>
+    </div>
+    </div>
+    <script type="module" src="/src/overdue.js"></script>
+</body>
+</html>

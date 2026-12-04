@@ -1,0 +1,142 @@
+body {
+    background-color: #F1F5F9;
+    margin: 0;
+    padding: 15px 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.main_area {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-height: calc(100vh - 30px);
+}
+
+.sidebar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 70px;
+    border-radius: 30px;
+    padding: 0 6px;
+    background-color: #FFFFFF;
+    border: #E2E8F0 1px solid;
+}
+
+.inactive {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    height: 50px;
+    border-radius: 30px;
+    background-color: #E2E8F0;
+    border: none;
+    color: #334155;
+    font-size: 28px;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #334155;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    background-image: url("/coolpic.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.content_area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    flex: 1;
+    border-radius: 30px;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: #E2E8F0 1px solid;
+}
+
+.block_header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    border-radius: 30px;
+    background-color: #334155;
+    color: #FFFFFF;
+    font-size: 28px;
+}
+
+.form_area {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 700px;
+    margin: auto 0;
+}
+
+.input_area {
+    width: 100%;
+    height: 55px;
+    border-radius: 30px;
+    padding: 0 25px;
+    box-sizing: border-box;
+    background-color: #F8FAFC;
+    border: #CBD5E1 1px solid;
+    outline: none;
+    color: #334155;
+    font-family: inherit;
+    font-size: 26px;
+}
+
+.input_area::placeholder {
+    color: #94A3B8;
+}
+
+.buttons_row {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn_save, .btn_cancel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    height: 55px;
+    border-radius: 30px;
+    font-size: 28px;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: inherit;
+    border: none;
+}
+
+.btn_save {
+    background-color: #4F46E5;
+    color: #FFFFFF;
+}
+
+.btn_cancel {
+    background-color: #E2E8F0;
+    color: #334155;
+}

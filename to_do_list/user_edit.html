@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Edit</title>
+    <link rel="stylesheet" href="/src/user_edit.css">
+</head>
+<body>
+    <div class="main_area">
+        <div class="sidebar">
+            <a href="my_tasks.html" class="inactive">My Tasks</a>
+            <a href="today.html" class="inactive">Today</a>
+            <a href="overdue.html" class="inactive">Overdue</a>
+            <a href="new_task.html" class="inactive">New Task</a>
+            <a href="profile.html" class="profile active_profile"></a>
+        </div>
+        <div class="content_area">
+            <div class="block_header">User login</div>
+            <div class="columns_area">
+                <div class="col col_param">
+                    <div class="col_header">Parameter</div>
+                    <div class="param_cell">ID</div>
+                    <div class="param_cell">Login</div>
+                    <div class="param_cell">Role</div>
+                    <div class="param_cell">Full Name</div>
+                    <div class="param_cell">Age</div>
+                    <div class="param_cell">City</div>
+                    <div class="param_cell">Department</div>
+                </div>
+                <div class="col col_info">
+                    <div class="col_header">Info</div>
+                    <input id="id_input" class="info_input" type="text" readonly>
+                    <input id="login_input" class="info_input" type="text">
+                    <input id="role_input" class="info_input" type="text">
+                    <input id="fullname_input" class="info_input" type="text">
+                    <input id="age_input" class="info_input" type="text">
+                    <input id="city_input" class="info_input" type="text">
+                    <input id="department_input" class="info_input" type="text">
+                </div>
+                <div class="col col_edit">
+                    <div class="col_header">Edit</div>
+                    <button type="button" class="edit_icon_btn">✏️</button>
+                    <button type="button" class="edit_icon_btn">✏️</button>
+                    <button type="button" class="edit_icon_btn">✏️</button>
+                    <button type="button" class="edit_icon_btn">✏️</button>
+                    <button type="button" class="edit_icon_btn">✏️</button>
+                    <button type="button" class="edit_icon_btn">✏️</button>
+                    <button type="button" class="edit_icon_btn">✏️</button>
+                </div>
+            </div>
+            <div class="bottom_buttons">
+                <button type="button" class="btn_save">Save</button>
+                <a href="admin_panel.html" class="btn_cancel">Cancel</a>
+                <button type="button" class="btn_delete">Delete</button>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="/src/user_edit.js"></script>
+</body>
+</body>
+</html>
